@@ -1,0 +1,11 @@
+LOGIFLOW DATA QUALITY REPORT
+========================================
+Original rows: 180519
+Original columns: 53
+Cleaned rows: 180519
+Cleaned columns: 41
+Duplicates removed: 0
+Columns removed: ['Customer Email', 'Customer Password', 'Customer Fname', 'Customer Lname', 'Customer Street', 'Customer Zipcode', 'Customer City', 'Customer State', 'Customer Country', 'Order Zipcode', 'Product Description', 'Product Image', 'Latitude', 'Longitude']
+
+Remaining missing values:
+Series([], )
