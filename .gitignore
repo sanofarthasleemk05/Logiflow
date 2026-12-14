@@ -1,0 +1,29 @@
+
+# Virtual Environment
+venv/
+.venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Dataset files
+data/raw/*.csv
+data/processed/*.csv
+
+# Database
+data/processed/*.db
+
+# ML models
+data/processed/*.pkl
+
+# Environment variables
+.env
+.env.*
+
+# VS Code
+.vscode/
+
+# Temporary files
+*.log
+.ipynb_checkpoints/
